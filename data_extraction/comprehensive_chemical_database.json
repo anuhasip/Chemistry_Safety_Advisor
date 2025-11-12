@@ -1,0 +1,1555 @@
+{
+  "sulfuric acid": {
+    "name": "Sulfuric Acid",
+    "cas": "7664-93-9",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "oxidizer",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "water",
+      "bases",
+      "cyanides",
+      "chlorates",
+      "organic_materials",
+      "metals"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "face_shield",
+      "lab_coat",
+      "apron"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Always add acid to water slowly, never reverse. Highly exothermic.",
+    "first_aid": "Flush with water for 15 minutes. Seek medical attention.",
+    "waste": "acid_waste_container",
+    "risk_level": "high"
+  },
+  "hydrochloric acid": {
+    "name": "Hydrochloric Acid",
+    "cas": "7647-01-0",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "bases",
+      "oxidizers",
+      "metals"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Use in fume hood. Highly corrosive to respiratory tract.",
+    "first_aid": "Flush with water. Inhalation: move to fresh air.",
+    "waste": "acid_waste_container",
+    "risk_level": "high"
+  },
+  "nitric acid": {
+    "name": "Nitric Acid",
+    "cas": "7697-37-2",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "oxidizer",
+      "toxic"
+    ],
+    "incompatibilities": [
+      "organic_compounds",
+      "metals",
+      "bases",
+      "cyanides"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "face_shield",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet_separate",
+    "handling": "Strong oxidizer. Reacts violently with organics. Use in fume hood.",
+    "first_aid": "Flush with water. Inhalation: fresh air immediately.",
+    "waste": "oxidizer_acid_waste",
+    "risk_level": "high"
+  },
+  "acetic acid": {
+    "name": "Acetic Acid",
+    "cas": "64-19-7",
+    "category": "flammable",
+    "hazards": [
+      "corrosive",
+      "flammable",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases",
+      "metals"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Use in well-ventilated area. Flammable vapor.",
+    "first_aid": "Flush with water. Wash contaminated skin.",
+    "waste": "organic_acid_waste",
+    "risk_level": "medium"
+  },
+  "phosphoric acid": {
+    "name": "Phosphoric Acid",
+    "cas": "7664-38-2",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "bases",
+      "metals",
+      "cyanides"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Moderately corrosive. Less hazardous than mineral acids.",
+    "first_aid": "Flush with water thoroughly.",
+    "waste": "acid_waste_container",
+    "risk_level": "medium"
+  },
+  "hydrofluoric acid": {
+    "name": "Hydrofluoric Acid",
+    "cas": "7664-39-3",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "bases",
+      "metals",
+      "glass",
+      "silicon_compounds"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "face_shield",
+      "chemical_goggles",
+      "acid_resistant_apron",
+      "fume_hood"
+    ],
+    "storage": "plastic_containers_separate_cabinet",
+    "handling": "Extremely dangerous. Causes deep tissue damage. Use in fume hood with calcium gluconate gel available.",
+    "first_aid": "Flush with water and apply calcium gluconate gel. Seek IMMEDIATE medical attention.",
+    "waste": "hf_waste_special_container",
+    "risk_level": "extreme"
+  },
+  "perchloric acid": {
+    "name": "Perchloric Acid",
+    "cas": "7601-90-3",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "oxidizer",
+      "reactive"
+    ],
+    "incompatibilities": [
+      "organic_materials",
+      "metals",
+      "reducing_agents",
+      "dehydrating_agents"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "face_shield",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "glass_containers_separate_from_organics",
+    "handling": "Forms explosive perchlorate salts. Use specialized perchloric acid fume hood.",
+    "first_aid": "Flush with water. Remove contaminated clothing.",
+    "waste": "oxidizer_acid_waste_separate",
+    "risk_level": "high"
+  },
+  "formic acid": {
+    "name": "Formic Acid",
+    "cas": "64-18-6",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases",
+      "sulfuric_acid"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Use in fume hood. Strong reducing agent.",
+    "first_aid": "Flush with water. Seek medical attention for severe exposure.",
+    "waste": "organic_acid_waste",
+    "risk_level": "high"
+  },
+  "citric acid": {
+    "name": "Citric Acid",
+    "cas": "77-92-9",
+    "category": "acids",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases",
+      "nitrating_agents"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Low hazard. Avoid dust formation.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "tartaric acid": {
+    "name": "Tartaric Acid",
+    "cas": "87-69-4",
+    "category": "acids",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Low hazard. Common in food and pharmaceutical applications.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "oxalic acid": {
+    "name": "Oxalic Acid",
+    "cas": "144-62-7",
+    "category": "acids",
+    "hazards": [
+      "toxic",
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases",
+      "silver_compounds"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "toxic_cabinet",
+    "handling": "Toxic if ingested. Use in well-ventilated area.",
+    "first_aid": "Flush with water. Do not induce vomiting if ingested.",
+    "waste": "toxic_waste",
+    "risk_level": "high"
+  },
+  "trifluoroacetic acid": {
+    "name": "Trifluoroacetic Acid",
+    "cas": "76-05-1",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "bases",
+      "oxidizers",
+      "metals"
+    ],
+    "required_ppe": [
+      "acid_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Strong acid with fluorine substituents. Use in fume hood.",
+    "first_aid": "Flush with water. Seek medical attention.",
+    "waste": "halogenated_acid_waste",
+    "risk_level": "high"
+  },
+  "p-toluenesulfonic acid": {
+    "name": "p-Toluenesulfonic Acid",
+    "cas": "104-15-4",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "bases",
+      "oxidizers",
+      "reducing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Strong organic acid. Handle with care.",
+    "first_aid": "Flush with water. Remove contaminated clothing.",
+    "waste": "organic_acid_waste",
+    "risk_level": "medium"
+  },
+  "boric acid": {
+    "name": "Boric Acid",
+    "cas": "10043-35-3",
+    "category": "acids",
+    "hazards": [
+      "toxic",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "bases",
+      "potassium"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Toxic if ingested. Avoid dust formation.",
+    "first_aid": "Flush with water. Seek medical attention if ingested.",
+    "waste": "aqueous_waste",
+    "risk_level": "medium"
+  },
+  "benzoic acid": {
+    "name": "Benzoic Acid",
+    "cas": "65-85-0",
+    "category": "acids",
+    "hazards": [
+      "irritant",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Low hazard. Common preservative.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "organic_waste",
+    "risk_level": "low"
+  },
+  "lactic acid": {
+    "name": "Lactic Acid",
+    "cas": "50-21-5",
+    "category": "acids",
+    "hazards": [
+      "corrosive",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Mild acid. Common in food and biological applications.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "malic acid": {
+    "name": "Malic Acid",
+    "cas": "6915-15-7",
+    "category": "acids",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses"
+    ],
+    "storage": "general_storage",
+    "handling": "Very low hazard. Common food additive.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "ascorbic acid": {
+    "name": "Ascorbic Acid",
+    "cas": "50-81-7",
+    "category": "acids",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases",
+      "heavy_metals"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses"
+    ],
+    "storage": "general_storage",
+    "handling": "Very low hazard. Vitamin C.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "sodium hydroxide": {
+    "name": "Sodium Hydroxide",
+    "cas": "1310-73-2",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "metals",
+      "ammonium_salts"
+    ],
+    "required_ppe": [
+      "base_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Highly exothermic when dissolving in water. Use caution.",
+    "first_aid": "Flush with water. Remove contaminated clothing.",
+    "waste": "base_waste_container",
+    "risk_level": "high"
+  },
+  "potassium hydroxide": {
+    "name": "Potassium Hydroxide",
+    "cas": "1310-58-3",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "toxic"
+    ],
+    "incompatibilities": [
+      "acids",
+      "metals",
+      "organic_materials"
+    ],
+    "required_ppe": [
+      "base_resistant_gloves",
+      "chemical_goggles",
+      "face_shield",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "More hazardous than NaOH. Extremely corrosive.",
+    "first_aid": "Flush with water immediately. Seek medical attention.",
+    "waste": "base_waste_container",
+    "risk_level": "high"
+  },
+  "ammonium hydroxide": {
+    "name": "Ammonium Hydroxide",
+    "cas": "1336-21-6",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "metals",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Use in fume hood. Releases ammonia gas.",
+    "first_aid": "Fresh air. Flush eyes/skin with water.",
+    "waste": "base_waste_container",
+    "risk_level": "high"
+  },
+  "calcium hydroxide": {
+    "name": "Calcium Hydroxide",
+    "cas": "1305-62-0",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "ammonium_salts",
+      "fluorine"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Moderately corrosive. Slightly soluble in water.",
+    "first_aid": "Flush with water. Remove contaminated clothing.",
+    "waste": "base_waste_container",
+    "risk_level": "medium"
+  },
+  "magnesium hydroxide": {
+    "name": "Magnesium Hydroxide",
+    "cas": "1309-42-8",
+    "category": "bases",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "strong_oxidizers"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses"
+    ],
+    "storage": "general_storage",
+    "handling": "Mild base. Common antacid.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "base_waste_container",
+    "risk_level": "low"
+  },
+  "barium hydroxide": {
+    "name": "Barium Hydroxide",
+    "cas": "17194-00-2",
+    "category": "bases",
+    "hazards": [
+      "toxic",
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "ammonium_salts",
+      "carbon_dioxide"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "toxic_cabinet",
+    "handling": "Toxic and corrosive. Use in fume hood.",
+    "first_aid": "Flush with water. Seek medical attention if ingested.",
+    "waste": "heavy_metal_waste",
+    "risk_level": "high"
+  },
+  "lithium hydroxide": {
+    "name": "Lithium Hydroxide",
+    "cas": "1310-65-2",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "metals",
+      "ammonium_salts"
+    ],
+    "required_ppe": [
+      "base_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Corrosive and toxic. Handle with care.",
+    "first_aid": "Flush with water. Seek medical attention.",
+    "waste": "base_waste_container",
+    "risk_level": "high"
+  },
+  "sodium carbonate": {
+    "name": "Sodium Carbonate",
+    "cas": "497-19-8",
+    "category": "bases",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "aluminum",
+      "fluorine"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Mild base. Avoid dust formation.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "sodium bicarbonate": {
+    "name": "Sodium Bicarbonate",
+    "cas": "144-55-8",
+    "category": "bases",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "strong_bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses"
+    ],
+    "storage": "general_storage",
+    "handling": "Very mild base. Common buffer and antacid.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "potassium carbonate": {
+    "name": "Potassium Carbonate",
+    "cas": "584-08-7",
+    "category": "bases",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "aluminum",
+      "fluorine"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Mild base. Hygroscopic.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "calcium carbonate": {
+    "name": "Calcium Carbonate",
+    "cas": "471-34-1",
+    "category": "bases",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "acids",
+      "aluminum",
+      "ammonium_salts"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses"
+    ],
+    "storage": "general_storage",
+    "handling": "Very mild base. Common in nature as limestone.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "triethylamine": {
+    "name": "Triethylamine",
+    "cas": "121-44-8",
+    "category": "bases",
+    "hazards": [
+      "flammable",
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "copper_alloys"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Flammable and corrosive organic base. Use in fume hood.",
+    "first_aid": "Fresh air. Flush with water. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "pyridine": {
+    "name": "Pyridine",
+    "cas": "110-86-1",
+    "category": "bases",
+    "hazards": [
+      "flammable",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "strong_oxidizing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Flammable, toxic organic base with unpleasant odor. Use in fume hood.",
+    "first_aid": "Fresh air immediately. Flush with water. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "ammonia": {
+    "name": "Ammonia",
+    "cas": "7664-41-7",
+    "category": "bases",
+    "hazards": [
+      "toxic",
+      "corrosive",
+      "flammable"
+    ],
+    "incompatibilities": [
+      "acids",
+      "halogens",
+      "heavy_metals"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "gas_cylinder_cabinet_well_ventilated",
+    "handling": "Use in fume hood. Extremely irritating to respiratory system.",
+    "first_aid": "Fresh air immediately. Flush eyes/skin with water.",
+    "waste": "vent_to_fume_hood",
+    "risk_level": "high"
+  },
+  "diisopropylethylamine": {
+    "name": "Diisopropylethylamine",
+    "cas": "7087-68-5",
+    "category": "bases",
+    "hazards": [
+      "flammable",
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "strong_oxidizing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Common organic base in synthesis. Use in fume hood.",
+    "first_aid": "Fresh air. Flush with water. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "triethanolamine": {
+    "name": "Triethanolamine",
+    "cas": "102-71-6",
+    "category": "bases",
+    "hazards": [
+      "irritant",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Mild organic base. Common in cosmetics and buffers.",
+    "first_aid": "Flush with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "ethylenediamine": {
+    "name": "Ethylenediamine",
+    "cas": "107-15-3",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "flammable",
+      "toxic"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "copper",
+      "copper_alloys"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Corrosive organic base. Use in fume hood.",
+    "first_aid": "Fresh air. Flush with water. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "1,8-diazabicyclo[5.4.0]undec-7-ene": {
+    "name": "DBU",
+    "cas": "6674-22-2",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "strong_oxidizing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Strong organic base. Use in fume hood.",
+    "first_aid": "Flush with water. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "guanidine carbonate": {
+    "name": "Guanidine Carbonate",
+    "cas": "593-85-1",
+    "category": "bases",
+    "hazards": [
+      "irritant",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "strong_oxidizers"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Strong organic base. Handle with care.",
+    "first_aid": "Flush with water. Seek medical attention if irritation persists.",
+    "waste": "organic_waste",
+    "risk_level": "medium"
+  },
+  "tetramethylammonium hydroxide": {
+    "name": "Tetramethylammonium Hydroxide",
+    "cas": "75-59-2",
+    "category": "bases",
+    "hazards": [
+      "corrosive",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "metals",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "base_resistant_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Strong organic base. Extremely corrosive. Use in fume hood.",
+    "first_aid": "Flush with water immediately. Seek medical attention.",
+    "waste": "organic_base_waste",
+    "risk_level": "high"
+  },
+  "acetone": {
+    "name": "Acetone",
+    "cas": "67-64-1",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "strong_acids",
+      "strong_bases"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Use in well-ventilated area. Keep away from ignition sources.",
+    "first_aid": "Fresh air. Wash exposed skin.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "medium"
+  },
+  "methanol": {
+    "name": "Methanol",
+    "cas": "67-56-1",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "toxic",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "strong_acids"
+    ],
+    "required_ppe": [
+      "gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Use in fume hood. Toxic by inhalation and skin absorption.",
+    "first_aid": "Fresh air immediately. Seek medical attention for ingestion.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "high"
+  },
+  "ethanol": {
+    "name": "Ethanol",
+    "cas": "64-17-5",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "acids"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Flammable. Use away from ignition sources.",
+    "first_aid": "Fresh air. Wash contaminated areas.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "medium"
+  },
+  "isopropanol": {
+    "name": "Isopropanol",
+    "cas": "67-63-0",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "acids"
+    ],
+    "required_ppe": [
+      "gloves",
+      "safety_glasses",
+      "lab_coat"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Highly flammable. Use in well-ventilated area.",
+    "first_aid": "Fresh air. Wash skin with soap and water.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "medium"
+  },
+  "diethyl ether": {
+    "name": "Diethyl Ether",
+    "cas": "60-29-7",
+    "category": "flammable",
+    "hazards": [
+      "extremely_flammable",
+      "health_hazard",
+      "peroxide_former"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "acids",
+      "halogens"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "explosion_proof_equipment"
+    ],
+    "storage": "flammable_cabinet_refrigerated",
+    "handling": "Extremely flammable. Forms explosive peroxides. Test for peroxides before use.",
+    "first_aid": "Fresh air immediately. No flames or sparks.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "high"
+  },
+  "chloroform": {
+    "name": "Chloroform",
+    "cas": "67-66-3",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "carcinogen",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "strong_bases",
+      "metals",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "ventilated_cabinet",
+    "handling": "Use in fume hood. Suspected carcinogen.",
+    "first_aid": "Fresh air immediately. Seek medical attention.",
+    "waste": "halogenated_organic_waste",
+    "risk_level": "high"
+  },
+  "hexane": {
+    "name": "Hexane",
+    "cas": "110-54-3",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "health_hazard",
+      "neurotoxic"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "acids"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Use in fume hood. Neurotoxic with chronic exposure.",
+    "first_aid": "Fresh air. Remove to well-ventilated area.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "high"
+  },
+  "toluene": {
+    "name": "Toluene",
+    "cas": "108-88-3",
+    "category": "flammable",
+    "hazards": [
+      "flammable",
+      "health_hazard",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "acids"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "flammable_cabinet",
+    "handling": "Use in fume hood. Harmful by inhalation.",
+    "first_aid": "Fresh air. Wash skin with soap and water.",
+    "waste": "non-halogenated_organic_waste",
+    "risk_level": "high"
+  },
+  "dmso": {
+    "name": "DMSO",
+    "cas": "67-68-5",
+    "category": "solvents",
+    "hazards": [
+      "health_hazard",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "acids",
+      "bases"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "tightly_sealed_container",
+    "handling": "Penetrates skin rapidly. Can carry contaminants through skin.",
+    "first_aid": "Wash thoroughly with water. Remove contaminated clothing.",
+    "waste": "organic_waste",
+    "risk_level": "medium"
+  },
+  "hydrogen peroxide": {
+    "name": "Hydrogen Peroxide",
+    "cas": "7722-84-1",
+    "category": "oxidizers",
+    "hazards": [
+      "oxidizer",
+      "corrosive",
+      "reactive"
+    ],
+    "incompatibilities": [
+      "organics",
+      "metals",
+      "bases",
+      "reducing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "oxidizer_cabinet",
+    "handling": "Decomposes violently with contaminants. >30% is particularly dangerous.",
+    "first_aid": "Flush with water. Remove contaminated clothing.",
+    "waste": "oxidizer_waste",
+    "risk_level": "high"
+  },
+  "potassium permanganate": {
+    "name": "Potassium Permanganate",
+    "cas": "7722-64-7",
+    "category": "oxidizers",
+    "hazards": [
+      "oxidizer",
+      "toxic",
+      "reactive"
+    ],
+    "incompatibilities": [
+      "organics",
+      "acids",
+      "reducing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "oxidizer_cabinet",
+    "handling": "Strong oxidizer. Reacts violently with organics and concentrated acids.",
+    "first_aid": "Flush with water. Seek medical attention for ingestion.",
+    "waste": "oxidizer_waste",
+    "risk_level": "high"
+  },
+  "sodium hypochlorite": {
+    "name": "Sodium Hypochlorite",
+    "cas": "7681-52-9",
+    "category": "oxidizers",
+    "hazards": [
+      "oxidizer",
+      "corrosive",
+      "toxic"
+    ],
+    "incompatibilities": [
+      "acids",
+      "ammonia",
+      "organics"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "oxidizer_cabinet_cool_dark",
+    "handling": "Releases toxic chlorine gas when mixed with acids.",
+    "first_aid": "Flush with water. Fresh air if chlorine gas inhaled.",
+    "waste": "oxidizer_waste",
+    "risk_level": "high"
+  },
+  "ammonium nitrate": {
+    "name": "Ammonium Nitrate",
+    "cas": "6484-52-2",
+    "category": "reactive",
+    "hazards": [
+      "oxidizer",
+      "reactive"
+    ],
+    "incompatibilities": [
+      "organics",
+      "reducing_agents",
+      "acids"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "oxidizer_cabinet_cool",
+    "handling": "Can explode when heated or contaminated.",
+    "first_aid": "Flush with water. Remove to fresh air.",
+    "waste": "oxidizer_waste",
+    "risk_level": "high"
+  },
+  "potassium cyanide": {
+    "name": "Potassium Cyanide",
+    "cas": "151-50-8",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "deadly_poison",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "double_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "poison_cabinet_locked",
+    "handling": "Extremely toxic. Use in fume hood with buddy system.",
+    "first_aid": "Amyl nitrite pearls. Seek IMMEDIATE medical attention.",
+    "waste": "cyanide_waste_separate",
+    "risk_level": "extreme"
+  },
+  "mercury": {
+    "name": "Mercury",
+    "cas": "7439-97-6",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "health_hazard",
+      "environmental_hazard"
+    ],
+    "incompatibilities": [
+      "acids",
+      "oxidizers",
+      "amalgam_forming_metals"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "secondary_containment_cool_area",
+    "handling": "Highly toxic vapor. Use in well-ventilated area. Clean spills immediately.",
+    "first_aid": "Fresh air. Seek medical attention for exposure.",
+    "waste": "heavy_metal_waste",
+    "risk_level": "high"
+  },
+  "formaldehyde": {
+    "name": "Formaldehyde",
+    "cas": "50-00-0",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "carcinogen",
+      "irritant"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "acids",
+      "bases"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "ventilated_cabinet",
+    "handling": "Use in fume hood. Known carcinogen.",
+    "first_aid": "Fresh air immediately. Flush eyes/skin with water.",
+    "waste": "formaldehyde_waste",
+    "risk_level": "high"
+  },
+  "phenol": {
+    "name": "Phenol",
+    "cas": "108-95-2",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "corrosive",
+      "health_hazard"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "bases"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "corrosive_cabinet",
+    "handling": "Use in fume hood. Can cause severe burns.",
+    "first_aid": "Wash with PEG solution or water. Seek medical attention.",
+    "waste": "phenol_waste",
+    "risk_level": "high"
+  },
+  "acrylamide": {
+    "name": "Acrylamide",
+    "cas": "79-06-1",
+    "category": "toxic",
+    "hazards": [
+      "toxic",
+      "carcinogen",
+      "neurotoxic"
+    ],
+    "incompatibilities": [
+      "oxidizers",
+      "acids",
+      "bases"
+    ],
+    "required_ppe": [
+      "double_gloves",
+      "chemical_goggles",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "toxic_cabinet",
+    "handling": "Use in fume hood. Neurotoxin and suspected carcinogen.",
+    "first_aid": "Wash thoroughly. Seek medical attention for exposure.",
+    "waste": "toxic_waste",
+    "risk_level": "high"
+  },
+  "sodium metal": {
+    "name": "Sodium Metal",
+    "cas": "7440-23-5",
+    "category": "reactive",
+    "hazards": [
+      "water_reactive",
+      "flammable",
+      "corrosive"
+    ],
+    "incompatibilities": [
+      "water",
+      "acids",
+      "halogenated_compounds"
+    ],
+    "required_ppe": [
+      "face_shield",
+      "fire_resistant_gloves",
+      "lab_coat",
+      "apron"
+    ],
+    "storage": "under_mineral_oil_in_sealed_container",
+    "handling": "Handle under inert atmosphere. Reacts violently with water.",
+    "first_aid": "Class D fire extinguisher only. Do not use water.",
+    "waste": "reactive_metal_waste",
+    "risk_level": "high"
+  },
+  "sodium chloride": {
+    "name": "Sodium Chloride",
+    "cas": "7647-14-5",
+    "category": "other",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers"
+    ],
+    "required_ppe": [
+      "safety_glasses",
+      "gloves"
+    ],
+    "storage": "general_storage",
+    "handling": "Low hazard. Avoid dust formation.",
+    "first_aid": "Wash with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "potassium iodide": {
+    "name": "Potassium Iodide",
+    "cas": "7681-11-0",
+    "category": "other",
+    "hazards": [
+      "irritant"
+    ],
+    "incompatibilities": [
+      "strong_oxidizers",
+      "acids"
+    ],
+    "required_ppe": [
+      "safety_glasses",
+      "gloves"
+    ],
+    "storage": "general_storage",
+    "handling": "Low hazard. Light sensitive.",
+    "first_aid": "Wash with water if irritation occurs.",
+    "waste": "aqueous_waste",
+    "risk_level": "low"
+  },
+  "copper sulfate": {
+    "name": "Copper Sulfate",
+    "cas": "7758-98-7",
+    "category": "other",
+    "hazards": [
+      "toxic",
+      "irritant",
+      "environmental_hazard"
+    ],
+    "incompatibilities": [
+      "magnesium",
+      "phosphorus"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "general_storage",
+    "handling": "Toxic to aquatic life. Avoid dust formation.",
+    "first_aid": "Flush with water. Seek medical attention if ingested.",
+    "waste": "heavy_metal_waste",
+    "risk_level": "medium"
+  },
+  "silver nitrate": {
+    "name": "Silver Nitrate",
+    "cas": "7761-88-8",
+    "category": "other",
+    "hazards": [
+      "oxidizer",
+      "corrosive",
+      "toxic"
+    ],
+    "incompatibilities": [
+      "organics",
+      "reducing_agents",
+      "ammonia"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat"
+    ],
+    "storage": "light_sensitive_container",
+    "handling": "Causes black stains on skin. Light sensitive.",
+    "first_aid": "Flush with water. Stains will fade in few days.",
+    "waste": "heavy_metal_waste",
+    "risk_level": "medium"
+  },
+  "ammonia gas": {
+    "name": "Ammonia Gas",
+    "cas": "7664-41-7",
+    "category": "other",
+    "hazards": [
+      "toxic",
+      "corrosive",
+      "flammable"
+    ],
+    "incompatibilities": [
+      "acids",
+      "halogens",
+      "oxidizers"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "gas_cylinder_cabinet_well_ventilated",
+    "handling": "Use in fume hood. Extremely irritating to respiratory system.",
+    "first_aid": "Fresh air immediately. Seek medical attention.",
+    "waste": "vent_to_fume_hood",
+    "risk_level": "high"
+  },
+  "chlorine gas": {
+    "name": "Chlorine Gas",
+    "cas": "7782-50-5",
+    "category": "other",
+    "hazards": [
+      "toxic",
+      "oxidizer",
+      "corrosive"
+    ],
+    "incompatibilities": [
+      "organics",
+      "ammonia",
+      "reducing_agents"
+    ],
+    "required_ppe": [
+      "chemical_goggles",
+      "gloves",
+      "lab_coat",
+      "fume_hood"
+    ],
+    "storage": "gas_cylinder_cabinet_corrosive",
+    "handling": "Use in fume hood. Highly toxic and corrosive.",
+    "first_aid": "Fresh air immediately. Seek medical attention.",
+    "waste": "vent_to_fume_hood",
+    "risk_level": "high"
+  }
+}

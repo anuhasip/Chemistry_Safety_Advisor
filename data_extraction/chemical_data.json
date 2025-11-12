@@ -1,0 +1,178 @@
+{
+  "sulfuric acid": {
+    "name": "sulfuric acid",
+    "pubchem_cid": "1118",
+    "hazards": [],
+    "incompatibilities": [
+      "bases",
+      "water",
+      "chlorates",
+      "organic_materials"
+    ],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "hydrochloric acid": {
+    "name": "hydrochloric acid",
+    "pubchem_cid": "313",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "sodium hydroxide": {
+    "name": "sodium hydroxide",
+    "pubchem_cid": "14798",
+    "hazards": [],
+    "incompatibilities": [
+      "metals",
+      "ammonium_salts",
+      "acids"
+    ],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "nitric acid": {
+    "name": "nitric acid",
+    "pubchem_cid": "944",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "acetone": {
+    "name": "acetone",
+    "pubchem_cid": "180",
+    "hazards": [],
+    "incompatibilities": [
+      "strong_oxidizers"
+    ],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "methanol": {
+    "name": "methanol",
+    "pubchem_cid": "887",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "ethanol": {
+    "name": "ethanol",
+    "pubchem_cid": "702",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "sodium chloride": {
+    "name": "sodium chloride",
+    "pubchem_cid": "5234",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "potassium hydroxide": {
+    "name": "potassium hydroxide",
+    "pubchem_cid": "14797",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "ammonia": {
+    "name": "ammonia",
+    "pubchem_cid": "222",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "hydrogen peroxide": {
+    "name": "hydrogen peroxide",
+    "pubchem_cid": "784",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "acetic acid": {
+    "name": "acetic acid",
+    "pubchem_cid": "176",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "toluene": {
+    "name": "toluene",
+    "pubchem_cid": "1140",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "hexane": {
+    "name": "hexane",
+    "pubchem_cid": "8058",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  },
+  "diethyl ether": {
+    "name": "diethyl ether",
+    "pubchem_cid": "3283",
+    "hazards": [],
+    "incompatibilities": [],
+    "required_ppe": [],
+    "handling_notes": [],
+    "storage_notes": [],
+    "raw_ghs_data": [],
+    "data_source": "pubchem"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "Acetone": {
+    "cid": 180,
+    "h_codes": [
+      "H336",
+      "H319",
+      "H225"
+    ],
+    "ph": null,
+    "groups": [
+      "Flammable"
+    ]
+  },
+  "Nitric Acid": {
+    "cid": 944,
+    "h_codes": [
+      "H272",
+      "H330",
+      "H314"
+    ],
+    "ph": null,
+    "groups": [
+      "Oxidizer",
+      "Corrosive"
+    ]
+  },
+  "Sodium Hypochlorite": {
+    "cid": 23665760,
+    "h_codes": [
+      "H318",
+      "H314",
+      "H400",
+      "H410"
+    ],
+    "ph": null,
+    "groups": [
+      "Corrosive"
+    ]
+  },
+  "Ammonia": {
+    "cid": 222,
+    "h_codes": [
+      "H331",
+      "H314",
+      "H400",
+      "H221"
+    ],
+    "ph": 1.0,
+    "groups": [
+      "Acid",
+      "Corrosive",
+      "Flammable"
+    ]
+  },
+  "Sulfuric Acid": {
+    "cid": 1118,
+    "h_codes": [
+      "H314"
+    ],
+    "ph": 1.0,
+    "groups": [
+      "Acid",
+      "Corrosive"
+    ]
+  },
+  "Sodium Hydroxide": {
+    "cid": 14798,
+    "h_codes": [
+      "H314"
+    ],
+    "ph": 1.0,
+    "groups": [
+      "Acid",
+      "Corrosive"
+    ]
+  }
+}
